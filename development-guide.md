@@ -114,15 +114,3 @@ function Write-SqlName {
 }
 ```
 
-
-**Adding New Check Procedures**
-
-
-**Adding New Chart Procedures**
-
-
-**Adding New Check/Chart Configurations**
-
-
-**Adding New Fact Procedures**
-
