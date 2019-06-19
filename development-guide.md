@@ -2,16 +2,16 @@
 * https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt?view=sql-server-2017#offline-install
 * https://git-for-windows.github.io/
 
+
 # General Tips
 **Desired Code Attributes:**
-* Maintainability
-* Dependability
-* Efficiency
-* Usability
+* Maintainable
+* Usable
+* Dependable
+* Efficient
 
 **Preferred Programming Languages:**
 * T-SQL
-* C# .NET
 * PowerShell
 
 **Security Rules:**
@@ -22,7 +22,7 @@
 **Principle Behaviours**  
 Unless an operator/installer has actively changed the configuration during install, these are the required principle behaviours:
 * All checks must be configured to enabled.
-* Sensitive data must be sanitized before being exposed to external channels, e.g. logs.
+* Sensitive data must be sanitized before being exposed to external channels, e.g. logs collected and sent off site.
 * Where historical records are stored in a database, a process must exist to delete aged records based on a default retention period.
 * All database check configurations are to be stored in the solution database. Other configurations including RDBMS native configurations are to be ignored. This is to consolidate and simplify day-to-day management of configurations.   
 
