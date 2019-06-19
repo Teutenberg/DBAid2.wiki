@@ -100,14 +100,19 @@ END
 * Functions are to be capitalised Kebab-Case. ($myObject = Get-Function)
 * Object Methods and Properties are to be PascalCase. ($myObject.MyProperty, $myObject.MyMethod(1))
 * Be as explicit when coding as possible, avoid short-cuts. (BAD = "gci | ? {$_}" ; GOOD "Get-ChildItem | Where-Object {$_})
+```PowerShell
+function Write-SqlName {
+    Param (
+        [parameter(Mandatory=$false)]
+        [string[]]$ServerInstance,
+    )
 
-**Naming Convention**
-* Schema names are to be lower-case single word names, e.g. [check], [chart], [maintenance], [health], etc.
-* Table/view names are to be lower-case with underscores between words, e.g. [hello_world].  
-* Procedure/function names are to be lower-case starting with a verb, and with underscores between words, e.g. [get_hello_world], [configure_hello_world], etc.
-* External parameters are to be lower-case with underscores between words, e.g. [@hello_world]. 
-* Output parameters are to be lower-case starting with "out", and with underscores between words, e.g. [@out_hello_world]. 
-* Internal use only parameters are to be lower-case starting with an underscore, and with underscores between words, e.g. [@_hello_world]. 
+    foreach ($iServer in $ServerInstance) {
+        $myServer = $iServer 
+        Write-Output $myServer
+    }
+}
+```
 
 
 **Adding New Check Procedures**
