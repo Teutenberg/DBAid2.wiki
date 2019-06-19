@@ -1,5 +1,3 @@
-[Home](./Home)
-
 # Windows Development Tools
 * https://git-for-windows.github.io/
 * https://visualstudio.github.com/
@@ -108,4 +106,3 @@ END
 
 **Adding New Fact Procedures**
 
-[Home](./Home)
