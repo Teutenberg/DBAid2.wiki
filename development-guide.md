@@ -36,7 +36,6 @@ Unless an operator/installer has actively changed the configuration during insta
 /* This is my comment about logic and reasoning */
 ```
 
-
 **Code Formatting Transact-SQL**
 * Keywords are to be UPPER-CASE.
 * User names and aliases are to be lower-case.
@@ -95,55 +94,12 @@ END
 <# This is my comment about logic and reasoning #>
 ```
 
-
-**Code Formatting Transact-SQL**
-* Keywords are to be UPPER-CASE.
-* User names and aliases are to be lower-case.
-* Object references are to use two part naming, e.g. [schema].[object_name].
-* SQL clause keywords are to start on newlines (except DISTINCT, TOP, and when part of conditional logic), e.g. 
-```SQL
-SELECT DISTINCT TOP(10) [col1]
-    ,[col2]
-FROM [schema].[table_name]
-WHERE [col1] = 1
-GROUP BY [col2]
-HAVING (SUM([col1) > 1)
-ORDER BY [Col1]
-    ,[col2];
-```
-* Commas are to start on newlines, with one tab indent on the parent keyword. e.g.  
-```SQL
-SELECT [col1] 
-    ,[col2] 
-FROM [schema].[table_name] 
-ORDER BY [col1] 
-    ,[col2];
-```
-* Object names (except functions and variables) are to be quoted with square brackets, e.g. 
-```SQL
-SELECT [col1]
-   ,@DB_ID() AS [db_id] 
-FROM [dbo].[table_name];
-```
-* Indent join conditions, e.g. 
-```SQL
-SELECT [a].[col1]
-FROM [schema].[table_name1] AS [a]
-    INNER JOIN [schema].[table_name2] AS [b]
-        ON [a].[col1] = [b].[col1]
-WHERE [b],[col1] = 1;
-```
-* Indent inside conditional and code blocks, e.g. 
-```SQL
-IF EXISTS (SELECT 1 FROM [schema].[table] WHERE [col1] = 1)
-    PRINT N'Hello World!';
-ELSE
-BEGIN
-    PRINT N'Hello World!';
-END
-```
-* End statements with a semi-colon ";".
-* Be as explicit when coding as possible, avoid short-cuts.
+**Code Formatting PowerShell**
+* types, Conditionals, and loops to be lowercase. ([string], [array], if, foreach, while, -not, -in, -eq, etc...)
+* User variables to be camelCase. ($myObject = $null)
+* Functions are to be capitalised Kebab-Case. ($myObject = Get-Function)
+* Object Methods and Properties are to be PascalCase. ($myObject.MyProperty, $myObject.MyMethod(1))
+* Be as explicit when coding as possible, avoid short-cuts. (BAD = "gci | ? {$_}" ; GOOD "Get-ChildItem | Where-Object {$_})
 
 **Naming Convention**
 * Schema names are to be lower-case single word names, e.g. [check], [chart], [maintenance], [health], etc.
