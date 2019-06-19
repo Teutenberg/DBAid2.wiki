@@ -102,7 +102,7 @@ END
 * Be as explicit when coding as possible, avoid short-cuts. (BAD = "gci | ? {$_}" ; GOOD "Get-ChildItem | Where-Object {$_})
 ```PowerShell
 function Write-SqlName {
-    Param (
+    param (
         [parameter(Mandatory=$false)]
         [string[]]$ServerInstance,
     )
