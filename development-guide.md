@@ -1,6 +1,6 @@
 # Windows Development Tools
+* https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt?view=sql-server-2017#offline-install
 * https://git-for-windows.github.io/
-* https://visualstudio.github.com/
 
 # General Tips
 **Desired Code Attributes:**
