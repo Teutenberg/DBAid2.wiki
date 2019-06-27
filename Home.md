@@ -12,3 +12,14 @@ Asset package "_dbaid.yymmdd.nn.zip" contains release code for deployment.
 &nbsp;&nbsp;&nbsp;&nbsp; **.\collector**  
 &nbsp;&nbsp;&nbsp;&nbsp; **.\conffig**  
 5. Copy the contents of **.\checkmk\bin\Release\\** to **"C:\Program Files (x86)\check_mk\local"**
+
+### Configuration
+#### Global Settings
+Edit database tables 
+1. [_dbaid].[system].[configuration]
+
+#### CheckMk
+Edit database tables 
+1. [_dbaid].[checkmk].[config_database]
+2. [_dbaid].[checkmk].[config_agentjob]
+3. [_dbaid].[checkmk].[config_alwayson]
